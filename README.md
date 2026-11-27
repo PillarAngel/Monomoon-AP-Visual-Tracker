@@ -7,7 +7,7 @@ A map tracker for the Archipelago randomizer for Monomoon.
 Required files:
 
 
--[Archipelago Visual Tracker apworld](https://github.com/Wakamu/Archipelago/releases/latest) (visualtracker.apworld)
+-[Archipelago Visual Tracker](https://github.com/Wakamu/Archipelago/releases/latest) (visualtracker.apworld)
 
 -[Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) (tracker.apworld)
 
