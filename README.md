@@ -8,7 +8,7 @@ Required files:
 
 -[Archipelago Visual Tracker apworld](https://github.com/Wakamu/Archipelago/releases/latest)
 
--Monomoon AP Visual Tracker pack
+-[Monomoon AP Visual Tracker pack](https://github.com/PillarAngel/Monomoon-AP-Visual-Tracker/releases/latest)
 
 1. Place visualtracker.apworld in your worlds folder or double click.
 2. Open Archipelago Launcher and run Archipelago Visual Tracker once, then close it. This'll create a new folder in your AP root folder called visual_packs.
