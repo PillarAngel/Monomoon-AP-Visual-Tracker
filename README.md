@@ -1,6 +1,10 @@
 # Monomoon-AP-Visual-Tracker
 A map tracker for the Archipelago randomizer for Monomoon.
 
+Room map by Loeris Otter
+
+In game map by DragonSlayr15001
+
 
 # SETUP
 
