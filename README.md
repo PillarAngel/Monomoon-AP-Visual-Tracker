@@ -14,6 +14,7 @@ Required files:
 -[Archipelago Visual Tracker](https://github.com/Wakamu/Archipelago/releases/latest) (visualtracker.apworld)
 
 -[Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.8) (tracker.apworld)
+
 NOTE: Visual Tracker is currently incompatible with version 0.3.9 and newer, so until Visual tracker gets updated, you must use version 0.3.8 for the monomoon tracker to function. The link above with link to that version.
 
 -[Monomoon AP Visual Tracker pack](https://github.com/PillarAngel/Monomoon-AP-Visual-Tracker/releases/latest) (MONOMOON.zip)
