@@ -2169,8 +2169,8 @@
               "size": 32
             },
             {
-              "x": 3257,
-              "y": 836,
+              "x": 3262,
+              "y": 838,
               "locations": [
                 "Skull Relic"
               ],
@@ -2405,6 +2405,894 @@
               "y": 1226,
               "locations": [
                 "Activate Braziers"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1704,
+              "y": 1279,
+              "locations": [
+                "Abyss Checkpoint (12,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2123,
+              "y": 1290,
+              "locations": [
+                "Abyss Checkpoint (15,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2399,
+              "y": 1340,
+              "locations": [
+                "Abyss Checkpoint (17,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2547,
+              "y": 1383,
+              "locations": [
+                "Abyss Checkpoint (18,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2658,
+              "y": 1446,
+              "locations": [
+                "Abyss Checkpoint (19,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2788,
+              "y": 1305,
+              "locations": [
+                "Abyss Checkpoint (20,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1368,
+              "y": 1438,
+              "locations": [
+                "Bamboo Grove Checkpoint (10,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1776,
+              "y": 135,
+              "locations": [
+                "Castle Checkpoint (13,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1939,
+              "y": 207,
+              "locations": [
+                "Castle Checkpoint (14,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2102,
+              "y": 328,
+              "locations": [
+                "Castle Checkpoint (15,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2089,
+              "y": 135,
+              "locations": [
+                "Castle Checkpoint (15,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2413,
+              "y": 327,
+              "locations": [
+                "Castle Checkpoint (17,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2703,
+              "y": 944,
+              "locations": [
+                "Catacombs Checkpoint (19,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2831,
+              "y": 732,
+              "locations": [
+                "Catacombs Checkpoint (20,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2856,
+              "y": 901,
+              "locations": [
+                "Catacombs Checkpoint (20,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3015,
+              "y": 718,
+              "locations": [
+                "Catacombs Checkpoint (21,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3146,
+              "y": 883,
+              "locations": [
+                "Catacombs Checkpoint (22,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3292,
+              "y": 987,
+              "locations": [
+                "Catacombs Checkpoint (23,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3214,
+              "y": 837,
+              "locations": [
+                "Catacombs Checkpoint (23,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3500,
+              "y": 711,
+              "locations": [
+                "Caverns Checkpoint (25,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3691,
+              "y": 654,
+              "locations": [
+                "Caverns Checkpoint (26,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3798,
+              "y": 517,
+              "locations": [
+                "Caverns Checkpoint (27,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2933,
+              "y": 590,
+              "locations": [
+                "Den Checkpoint (21,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2979,
+              "y": 505,
+              "locations": [
+                "Den Checkpoint (21,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3160,
+              "y": 498,
+              "locations": [
+                "Den Checkpoint (22,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3220,
+              "y": 640,
+              "locations": [
+                "Den Checkpoint (23,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3277,
+              "y": 582,
+              "locations": [
+                "Den Checkpoint (23,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2023,
+              "y": 1069,
+              "locations": [
+                "City Checkpoint (14,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2494,
+              "y": 1149,
+              "locations": [
+                "City Checkpoint (18,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3124,
+              "y": 1376,
+              "locations": [
+                "City Checkpoint (22,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3164,
+              "y": 1227,
+              "locations": [
+                "City Checkpoint (22,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3298,
+              "y": 1284,
+              "locations": [
+                "City Checkpoint (23,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3199,
+              "y": 1043,
+              "locations": [
+                "City Checkpoint (23,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3496,
+              "y": 1128,
+              "locations": [
+                "City Checkpoint (25,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3652,
+              "y": 1368,
+              "locations": [
+                "City Checkpoint (26,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3632,
+              "y": 1220,
+              "locations": [
+                "City Checkpoint (26,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3723,
+              "y": 993,
+              "locations": [
+                "City Checkpoint (26,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3655,
+              "y": 822,
+              "locations": [
+                "City Checkpoint (26,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3801,
+              "y": 1064,
+              "locations": [
+                "City Checkpoint (27,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3960,
+              "y": 1460,
+              "locations": [
+                "City Checkpoint (28,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3929,
+              "y": 916,
+              "locations": [
+                "City Checkpoint (28,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2675,
+              "y": 1184,
+              "locations": [
+                "Deep Catacombs Checkpoint (19,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2845,
+              "y": 1036,
+              "locations": [
+                "Deep Catacombs Checkpoint (20,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3960,
+              "y": 611,
+              "locations": [
+                "Engineer Tower Checkpoint"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3089,
+              "y": 284,
+              "locations": [
+                "Forest Checkpoint (22,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3061,
+              "y": 129,
+              "locations": [
+                "Forest Checkpoint (22,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3433,
+              "y": 277,
+              "locations": [
+                "Forest Checkpoint (24,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3340,
+              "y": 171,
+              "locations": [
+                "Forest Checkpoint (24,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3478,
+              "y": 434,
+              "locations": [
+                "Forest Checkpoint (25,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3617,
+              "y": 193,
+              "locations": [
+                "Forest Checkpoint (26,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3758,
+              "y": 428,
+              "locations": [
+                "Forest Checkpoint (27,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3864,
+              "y": 250,
+              "locations": [
+                "Forest Checkpoint (27,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3904,
+              "y": 335,
+              "locations": [
+                "Forest Checkpoint (28,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2636,
+              "y": 285,
+              "locations": [
+                "Sky Ruins Checkpoint (19,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2093,
+              "y": 681,
+              "locations": [
+                "Workshop Checkpoint (15,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2313,
+              "y": 597,
+              "locations": [
+                "Workshop Checkpoint (16,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2257,
+              "y": 830,
+              "locations": [
+                "Workshop Checkpoint (16,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2437,
+              "y": 753,
+              "locations": [
+                "Workshop Checkpoint (17,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2698,
+              "y": 590,
+              "locations": [
+                "Workshop Checkpoint (19,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1400,
+              "y": 519,
+              "locations": [
+                "Glade Checkpoint (10,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1393,
+              "y": 277,
+              "locations": [
+                "Glade Checkpoint (10,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1584,
+              "y": 583,
+              "locations": [
+                "Glade Checkpoint (11,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1702,
+              "y": 427,
+              "locations": [
+                "Glade Checkpoint (12,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1655,
+              "y": 207,
+              "locations": [
+                "Glade Checkpoint (12,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1872,
+              "y": 292,
+              "locations": [
+                "Glade Checkpoint (13,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2441,
+              "y": 505,
+              "locations": [
+                "Glade Checkpoint (17,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2665,
+              "y": 420,
+              "locations": [
+                "Glade Checkpoint (19,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3068,
+              "y": 439,
+              "locations": [
+                "Glade Checkpoint (22,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1117,
+              "y": 597,
+              "locations": [
+                "Glade Checkpoint (8,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1068,
+              "y": 449,
+              "locations": [
+                "Glade Checkpoint (8,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1269,
+              "y": 363,
+              "locations": [
+                "Glade Checkpoint (9,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1372,
+              "y": 895,
+              "locations": [
+                "Waterworks Checkpoint (10,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1719,
+              "y": 654,
+              "locations": [
+                "Waterworks Checkpoint (12,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1668,
+              "y": 817,
+              "locations": [
+                "Waterworks Checkpoint (12,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1280,
+              "y": 661,
+              "locations": [
+                "Waterworks Checkpoint (9,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1417,
+              "y": 1220,
+              "locations": [
+                "Swamp Checkpoint (10,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1663,
+              "y": 908,
+              "locations": [
+                "Swamp Checkpoint (12,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1832,
+              "y": 1099,
+              "locations": [
+                "Swamp Checkpoint (13,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2080,
+              "y": 914,
+              "locations": [
+                "Swamp Checkpoint (15,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 589,
+              "y": 753,
+              "locations": [
+                "Swamp Checkpoint (4,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 596,
+              "y": 979,
+              "locations": [
+                "Swamp Checkpoint (4,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 713,
+              "y": 1072,
+              "locations": [
+                "Swamp Checkpoint (5,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 727,
+              "y": 902,
+              "locations": [
+                "Swamp Checkpoint (5,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 812,
+              "y": 830,
+              "locations": [
+                "Swamp Checkpoint (6,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1000,
+              "y": 753,
+              "locations": [
+                "Swamp Checkpoint (7,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 931,
+              "y": 1143,
+              "locations": [
+                "Swamp Checkpoint (7,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 933,
+              "y": 987,
+              "locations": [
+                "Swamp Checkpoint (7,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1252,
+              "y": 1048,
+              "locations": [
+                "Swamp Checkpoint (9,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1414,
+              "y": 1375,
+              "locations": [
+                "Sea Cave Checkpoint (10,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1022,
+              "y": 1368,
+              "locations": [
+                "Sea Cave Checkpoint (7,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1227,
+              "y": 1264,
+              "locations": [
+                "Sea Cave Checkpoint (9,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 137,
+              "y": 979,
+              "locations": [
+                "Coast Checkpoint (1,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 253,
+              "y": 831,
+              "locations": [
+                "Coast Checkpoint (2,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 388,
+              "y": 1057,
+              "locations": [
+                "Coast Checkpoint (3,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 649,
+              "y": 1212,
+              "locations": [
+                "Coast Checkpoint (5,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1086,
+              "y": 1207,
+              "locations": [
+                "Coast Checkpoint (8,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 126,
+              "y": 676,
+              "locations": [
+                "Tundra Checkpoint (1,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 250,
+              "y": 498,
+              "locations": [
+                "Tundra Checkpoint (2,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 590,
+              "y": 588,
+              "locations": [
+                "Tundra Checkpoint (4,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 564,
+              "y": 448,
+              "locations": [
+                "Tundra Checkpoint (4,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 951,
+              "y": 560,
+              "locations": [
+                "Tundra Checkpoint (7,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 88,
+              "y": 371,
+              "locations": [
+                "Cliffs Checkpoint (1,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 108,
+              "y": 136,
+              "locations": [
+                "Cliffs Checkpoint (1,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 367,
+              "y": 193,
+              "locations": [
+                "Cliffs Checkpoint (3,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 586,
+              "y": 357,
+              "locations": [
+                "Cliffs Checkpoint (4,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 884,
+              "y": 361,
+              "locations": [
+                "Cliffs Checkpoint (6,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 837,
+              "y": 213,
+              "locations": [
+                "Cliffs Checkpoint (6,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1011,
+              "y": 291,
+              "locations": [
+                "Cliffs Checkpoint (7,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1088,
+              "y": 350,
+              "locations": [
+                "Cliffs Checkpoint (8,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1096,
+              "y": 165,
+              "locations": [
+                "Cliffs Checkpoint (8,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2190,
+              "y": 511,
+              "locations": [
+                "Castle Interior Checkpoint"
               ],
               "size": 32
             }
