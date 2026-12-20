@@ -10,8 +10,8 @@
           "location_size": 32,
           "markers": [
             {
-              "x": 3503,
-              "y": 2204,
+              "x": 3506,
+              "y": 2203,
               "locations": [
                 "Abyss Red Orb (17,2)"
               ],
@@ -38,22 +38,6 @@
               "y": 1517,
               "locations": [
                 "Catacombs Yellow Orb (18,8)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 5099,
-              "y": 1093,
-              "locations": [
-                "Cavern Green Orb (25,12)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 5568,
-              "y": 1136,
-              "locations": [
-                "Cavern Green Orb (28,12)"
               ],
               "size": 32
             },
@@ -170,8 +154,8 @@
               "size": 32
             },
             {
-              "x": 3340,
-              "y": 1311,
+              "x": 3342,
+              "y": 1313,
               "locations": [
                 "Lab Yellow Orb (16,10)"
               ],
@@ -242,22 +226,6 @@
               "size": 32
             },
             {
-              "x": 2302,
-              "y": 2309,
-              "locations": [
-                "Bamboo Forest Quill (11,1)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 4606,
-              "y": 376,
-              "locations": [
-                "Cabin Library Quill"
-              ],
-              "size": 32
-            },
-            {
               "x": 3313,
               "y": 473,
               "locations": [
@@ -323,7 +291,7 @@
             },
             {
               "x": 2089,
-              "y": 1961,
+              "y": 1962,
               "locations": [
                 "Coast Quill (10,4)"
               ],
@@ -522,26 +490,10 @@
               "size": 32
             },
             {
-              "x": 3891,
-              "y": 590,
-              "locations": [
-                "Crown Relic"
-              ],
-              "size": 32
-            },
-            {
               "x": 4794,
               "y": 514,
               "locations": [
                 "Earth Dragon"
-              ],
-              "size": 32
-            },
-            {
-              "x": 786,
-              "y": 1555,
-              "locations": [
-                "Fish Telescope"
               ],
               "size": 32
             },
@@ -602,22 +554,6 @@
               "size": 32
             },
             {
-              "x": 4506,
-              "y": 706,
-              "locations": [
-                "Owl Telescope"
-              ],
-              "size": 32
-            },
-            {
-              "x": 5481,
-              "y": 1256,
-              "locations": [
-                "Rabbit Telescope"
-              ],
-              "size": 32
-            },
-            {
               "x": 4412,
               "y": 1785,
               "locations": [
@@ -658,10 +594,1066 @@
               "size": 32
             },
             {
-              "x": 831,
+              "x": 2554,
+              "y": 2075,
+              "locations": [
+                "Abyss Checkpoint (12,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3126,
+              "y": 2089,
+              "locations": [
+                "Abyss Checkpoint (15,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3505,
+              "y": 2158,
+              "locations": [
+                "Abyss Checkpoint (17,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3706,
+              "y": 2213,
+              "locations": [
+                "Abyss Checkpoint (18,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3863,
+              "y": 2299,
+              "locations": [
+                "Abyss Checkpoint (19,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4040,
+              "y": 2109,
+              "locations": [
+                "Abyss Checkpoint (20,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2099,
+              "y": 2290,
+              "locations": [
+                "Bamboo Grove Checkpoint (10,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2656,
+              "y": 516,
+              "locations": [
+                "Castle Checkpoint (13,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2880,
+              "y": 611,
+              "locations": [
+                "Castle Checkpoint (14,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3098,
+              "y": 778,
+              "locations": [
+                "Castle Checkpoint (15,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3085,
+              "y": 517,
+              "locations": [
+                "Castle Checkpoint (15,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3523,
+              "y": 775,
+              "locations": [
+                "Castle Checkpoint (17,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3157,
+              "y": 382,
+              "locations": [
+                "Castle Interior Checkpoint"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3921,
+              "y": 1615,
+              "locations": [
+                "Catacombs Checkpoint (19,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4092,
+              "y": 1328,
+              "locations": [
+                "Catacombs Checkpoint (20,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4127,
+              "y": 1561,
+              "locations": [
+                "Catacombs Checkpoint (20,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4343,
+              "y": 1309,
+              "locations": [
+                "Catacombs Checkpoint (21,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4520,
+              "y": 1530,
+              "locations": [
+                "Catacombs Checkpoint (22,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4718,
+              "y": 1673,
+              "locations": [
+                "Catacombs Checkpoint (23,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4609,
+              "y": 1472,
+              "locations": [
+                "Catacombs Checkpoint (23,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5005,
+              "y": 1297,
+              "locations": [
+                "Caverns Checkpoint (25,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5291,
+              "y": 1218,
+              "locations": [
+                "Caverns Checkpoint (26,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5409,
+              "y": 1036,
+              "locations": [
+                "Caverns Checkpoint (27,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2992,
+              "y": 1788,
+              "locations": [
+                "City Checkpoint (14,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3634,
+              "y": 1895,
+              "locations": [
+                "City Checkpoint (18,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4491,
+              "y": 2203,
+              "locations": [
+                "City Checkpoint (22,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4546,
+              "y": 2000,
+              "locations": [
+                "City Checkpoint (22,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4728,
+              "y": 2076,
+              "locations": [
+                "City Checkpoint (23,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4594,
+              "y": 1750,
+              "locations": [
+                "City Checkpoint (23,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5001,
+              "y": 1865,
+              "locations": [
+                "City Checkpoint (25,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5214,
+              "y": 2193,
+              "locations": [
+                "City Checkpoint (26,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5181,
+              "y": 1991,
+              "locations": [
+                "City Checkpoint (26,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5308,
+              "y": 1683,
+              "locations": [
+                "City Checkpoint (26,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5218,
+              "y": 1449,
+              "locations": [
+                "City Checkpoint (26,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5415,
+              "y": 1776,
+              "locations": [
+                "City Checkpoint (27,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5634,
+              "y": 2319,
+              "locations": [
+                "City Checkpoint (28,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5589,
+              "y": 1578,
+              "locations": [
+                "City Checkpoint (28,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3880,
+              "y": 1944,
+              "locations": [
+                "Deep Catacombs Checkpoint (19,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4113,
+              "y": 1743,
+              "locations": [
+                "Deep Catacombs Checkpoint (20,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5862,
+              "y": 1279,
+              "locations": [
+                "Engineer Tower Checkpoint"
+              ],
+              "size": 32
+            },
+            {
+              "x": 362,
+              "y": 834,
+              "locations": [
+                "Cliffs Checkpoint (1,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 383,
+              "y": 515,
+              "locations": [
+                "Cliffs Checkpoint (1,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 735,
+              "y": 593,
+              "locations": [
+                "Cliffs Checkpoint (3,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1034,
+              "y": 815,
+              "locations": [
+                "Cliffs Checkpoint (4,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1439,
+              "y": 826,
+              "locations": [
+                "Cliffs Checkpoint (6,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1380,
+              "y": 622,
+              "locations": [
+                "Cliffs Checkpoint (6,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1614,
+              "y": 728,
+              "locations": [
+                "Cliffs Checkpoint (7,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1719,
+              "y": 804,
+              "locations": [
+                "Cliffs Checkpoint (8,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1727,
+              "y": 555,
+              "locations": [
+                "Cliffs Checkpoint (8,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4229,
+              "y": 1134,
+              "locations": [
+                "Den Checkpoint (21,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4295,
+              "y": 1018,
+              "locations": [
+                "Den Checkpoint (21,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4541,
+              "y": 1009,
+              "locations": [
+                "Den Checkpoint (22,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4624,
+              "y": 1203,
+              "locations": [
+                "Den Checkpoint (23,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4705,
+              "y": 1123,
+              "locations": [
+                "Den Checkpoint (23,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 421,
+              "y": 1663,
+              "locations": [
+                "Coast Checkpoint (1,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 581,
+              "y": 1462,
+              "locations": [
+                "Coast Checkpoint (2,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 767,
+              "y": 1769,
+              "locations": [
+                "Coast Checkpoint (3,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1120,
+              "y": 1982,
+              "locations": [
+                "Coast Checkpoint (5,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1719,
+              "y": 1972,
+              "locations": [
+                "Coast Checkpoint (8,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4446,
+              "y": 717,
+              "locations": [
+                "Forest Checkpoint (22,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4410,
+              "y": 506,
+              "locations": [
+                "Forest Checkpoint (22,18)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4916,
+              "y": 709,
+              "locations": [
+                "Forest Checkpoint (24,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4785,
+              "y": 564,
+              "locations": [
+                "Forest Checkpoint (24,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4972,
+              "y": 920,
+              "locations": [
+                "Forest Checkpoint (25,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5165,
+              "y": 592,
+              "locations": [
+                "Forest Checkpoint (26,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5354,
+              "y": 911,
+              "locations": [
+                "Forest Checkpoint (27,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5502,
+              "y": 669,
+              "locations": [
+                "Forest Checkpoint (27,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5553,
+              "y": 785,
+              "locations": [
+                "Forest Checkpoint (28,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2148,
+              "y": 1036,
+              "locations": [
+                "Glade Checkpoint (10,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2138,
+              "y": 707,
+              "locations": [
+                "Glade Checkpoint (10,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2397,
+              "y": 1124,
+              "locations": [
+                "Glade Checkpoint (11,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2559,
+              "y": 910,
+              "locations": [
+                "Glade Checkpoint (12,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2492,
+              "y": 613,
+              "locations": [
+                "Glade Checkpoint (12,17)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2787,
+              "y": 727,
+              "locations": [
+                "Glade Checkpoint (13,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3566,
+              "y": 1017,
+              "locations": [
+                "Glade Checkpoint (17,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3867,
+              "y": 901,
+              "locations": [
+                "Glade Checkpoint (19,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4418,
+              "y": 932,
+              "locations": [
+                "Glade Checkpoint (22,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1760,
+              "y": 1142,
+              "locations": [
+                "Glade Checkpoint (8,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1692,
+              "y": 940,
+              "locations": [
+                "Glade Checkpoint (8,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1969,
+              "y": 825,
+              "locations": [
+                "Glade Checkpoint (9,15)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2161,
+              "y": 2204,
+              "locations": [
+                "Sea Cave Checkpoint (10,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1630,
+              "y": 2193,
+              "locations": [
+                "Sea Cave Checkpoint (7,2)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1907,
+              "y": 2050,
+              "locations": [
+                "Sea Cave Checkpoint (9,3)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3826,
+              "y": 717,
+              "locations": [
+                "Sky Ruins Checkpoint (19,16)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2174,
+              "y": 1982,
+              "locations": [
+                "Swamp Checkpoint (10,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2502,
+              "y": 1567,
+              "locations": [
+                "Swamp Checkpoint (12,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2731,
+              "y": 1829,
+              "locations": [
+                "Swamp Checkpoint (13,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3071,
+              "y": 1577,
+              "locations": [
+                "Swamp Checkpoint (15,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1038,
+              "y": 1355,
+              "locations": [
+                "Swamp Checkpoint (4,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1048,
+              "y": 1664,
+              "locations": [
+                "Swamp Checkpoint (4,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1209,
+              "y": 1789,
+              "locations": [
+                "Swamp Checkpoint (5,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1225,
+              "y": 1558,
+              "locations": [
+                "Swamp Checkpoint (5,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1344,
+              "y": 1461,
+              "locations": [
+                "Swamp Checkpoint (6,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1598,
+              "y": 1355,
+              "locations": [
+                "Swamp Checkpoint (7,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1506,
+              "y": 1887,
+              "locations": [
+                "Swamp Checkpoint (7,5)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1509,
+              "y": 1673,
+              "locations": [
+                "Swamp Checkpoint (7,7)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1944,
+              "y": 1761,
+              "locations": [
+                "Swamp Checkpoint (9,6)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 408,
+              "y": 1249,
+              "locations": [
+                "Tundra Checkpoint (1,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 577,
+              "y": 1007,
+              "locations": [
+                "Tundra Checkpoint (2,13)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1044,
+              "y": 1133,
+              "locations": [
+                "Tundra Checkpoint (4,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1005,
+              "y": 940,
+              "locations": [
+                "Tundra Checkpoint (4,14)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1531,
+              "y": 1094,
+              "locations": [
+                "Tundra Checkpoint (7,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2103,
+              "y": 1548,
+              "locations": [
+                "Waterworks Checkpoint (10,8)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2579,
+              "y": 1220,
+              "locations": [
+                "Waterworks Checkpoint (12,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2512,
+              "y": 1442,
+              "locations": [
+                "Waterworks Checkpoint (12,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1979,
+              "y": 1230,
+              "locations": [
+                "Waterworks Checkpoint (9,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3092,
+              "y": 1259,
+              "locations": [
+                "Workshop Checkpoint (15,11)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3390,
+              "y": 1144,
+              "locations": [
+                "Workshop Checkpoint (16,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3313,
+              "y": 1461,
+              "locations": [
+                "Workshop Checkpoint (16,9)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3560,
+              "y": 1354,
+              "locations": [
+                "Workshop Checkpoint (17,10)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3918,
+              "y": 1132,
+              "locations": [
+                "Workshop Checkpoint (19,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2301,
+              "y": 2310,
+              "locations": [
+                "Bamboo Grove Quill (11,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5102,
+              "y": 1086,
+              "locations": [
+                "Caverns Green Orb (25,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5557,
+              "y": 1124,
+              "locations": [
+                "Caverns Green Orb (28,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5890,
+              "y": 1132,
+              "locations": [
+                "City Dragon Egg Statue (29,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 777,
+              "y": 391,
+              "locations": [
+                "Cliffs Dragon Egg Statue (3,19)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 215,
+              "y": 1973,
+              "locations": [
+                "Coast Dragon Egg Statue (0,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3504,
+              "y": 1645,
+              "locations": [
+                "Wand Trial Puzzle 1"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3285,
+              "y": 1646,
+              "locations": [
+                "Wand Trial Puzzle 2"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3104,
+              "y": 1643,
+              "locations": [
+                "Wand Trial Puzzle 3"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3122,
+              "y": 1752,
+              "locations": [
+                "Wand Trial Puzzle 4"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3313,
+              "y": 1751,
+              "locations": [
+                "Wand Trial Puzzle 5"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3469,
+              "y": 1747,
+              "locations": [
+                "Wand Trial Puzzle 6"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3500,
+              "y": 1860,
+              "locations": [
+                "Wand Trial Puzzle 7"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3311,
+              "y": 1853,
+              "locations": [
+                "Wand Trial Puzzle 8"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3130,
+              "y": 1856,
+              "locations": [
+                "Wand Trial Puzzle 9"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4605,
+              "y": 380,
+              "locations": [
+                "Forest Library Quill"
+              ],
+              "size": 32
+            },
+            {
+              "x": 5482,
+              "y": 1257,
+              "locations": [
+                "City Telescope"
+              ],
+              "size": 32
+            },
+            {
+              "x": 788,
+              "y": 1557,
+              "locations": [
+                "Coast Telescope"
+              ],
+              "size": 32
+            },
+            {
+              "x": 827,
               "y": 726,
               "locations": [
-                "Wolf Telescope"
+                "Cliffs Telescope"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4508,
+              "y": 707,
+              "locations": [
+                "Forest Telescope"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3504,
+              "y": 1993,
+              "locations": [
+                "Activate Braziers"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3891,
+              "y": 591,
+              "locations": [
+                "Complete Crown Constellation"
               ],
               "size": 32
             }
@@ -701,22 +1693,6 @@
               "y": 880,
               "locations": [
                 "Catacombs Yellow Orb (18,8)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 3570,
-              "y": 572,
-              "locations": [
-                "Cavern Green Orb (25,12)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 3902,
-              "y": 606,
-              "locations": [
-                "Cavern Green Orb (28,12)"
               ],
               "size": 32
             },
@@ -901,22 +1877,6 @@
               "y": 1380,
               "locations": [
                 "Abyss Golden Quill (14,2)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 1500,
-              "y": 1460,
-              "locations": [
-                "Bamboo Forest Quill (11,1)"
-              ],
-              "size": 32
-            },
-            {
-              "x": 3260,
-              "y": 377,
-              "locations": [
-                "Cabin Library Quill"
               ],
               "size": 32
             },
@@ -1177,14 +2137,6 @@
               "size": 32
             },
             {
-              "x": 2683,
-              "y": 208,
-              "locations": [
-                "Crown Relic"
-              ],
-              "size": 32
-            },
-            {
               "x": 1242,
               "y": 121,
               "locations": [
@@ -1265,14 +2217,6 @@
               "size": 32
             },
             {
-              "x": 409,
-              "y": 901,
-              "locations": [
-                "Fish Telescope"
-              ],
-              "size": 32
-            },
-            {
               "x": 2333,
               "y": 135,
               "locations": [
@@ -1305,26 +2249,162 @@
               "size": 32
             },
             {
+              "x": 436,
+              "y": 294,
+              "locations": [
+                "Cliffs Telescope"
+              ],
+              "size": 32
+            },
+            {
               "x": 3130,
-              "y": 278,
+              "y": 280,
               "locations": [
-                "Owl Telescope"
+                "Forest Telescope"
               ],
               "size": 32
             },
             {
-              "x": 3841,
-              "y": 679,
+              "x": 2683,
+              "y": 208,
               "locations": [
-                "Rabbit Telescope"
+                "Complete Crown Constellation"
               ],
               "size": 32
             },
             {
-              "x": 438,
-              "y": 291,
+              "x": 3566,
+              "y": 564,
               "locations": [
-                "Wolf Telescope"
+                "Caverns Green Orb (25,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3904,
+              "y": 590,
+              "locations": [
+                "Caverns Green Orb (28,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 4056,
+              "y": 595,
+              "locations": [
+                "City Dragon Egg Statue (29,12)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 31,
+              "y": 1215,
+              "locations": [
+                "Coast Dragon Egg Statue (0,4)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 416,
+              "y": 71,
+              "locations": [
+                "Cliffs Dragon Egg Statue (3,19)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3260,
+              "y": 377,
+              "locations": [
+                "Forest Library Quill"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2399,
+              "y": 986,
+              "locations": [
+                "Wand Trial Puzzle 1"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2258,
+              "y": 986,
+              "locations": [
+                "Wand Trial Puzzle 2"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2115,
+              "y": 986,
+              "locations": [
+                "Wand Trial Puzzle 3"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2115,
+              "y": 1064,
+              "locations": [
+                "Wand Trial Puzzle 4"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2257,
+              "y": 1064,
+              "locations": [
+                "Wand Trial Puzzle 5"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2399,
+              "y": 1064,
+              "locations": [
+                "Wand Trial Puzzle 6"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2398,
+              "y": 1142,
+              "locations": [
+                "Wand Trial Puzzle 7"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2257,
+              "y": 1141,
+              "locations": [
+                "Wand Trial Puzzle 8"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2115,
+              "y": 1141,
+              "locations": [
+                "Wand Trial Puzzle 9"
+              ],
+              "size": 32
+            },
+            {
+              "x": 1512,
+              "y": 1460,
+              "locations": [
+                "Bamboo Grove Quill (11,1)"
+              ],
+              "size": 32
+            },
+            {
+              "x": 2396,
+              "y": 1226,
+              "locations": [
+                "Activate Braziers"
               ],
               "size": 32
             }
@@ -1358,6 +2438,54 @@
           "y": 43,
           "locations": [
             "Mirror Relic"
+          ],
+          "size": 32
+        },
+        {
+          "x": 126,
+          "y": 48,
+          "locations": [
+            "Abyss Checkpoint (12,3)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 693,
+          "y": 69,
+          "locations": [
+            "Abyss Checkpoint (15,3)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1069,
+          "y": 136,
+          "locations": [
+            "Abyss Checkpoint (17,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1273,
+          "y": 192,
+          "locations": [
+            "Abyss Checkpoint (18,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1424,
+          "y": 280,
+          "locations": [
+            "Abyss Checkpoint (19,1)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1603,
+          "y": 87,
+          "locations": [
+            "Abyss Checkpoint (20,3)"
           ],
           "size": 32
         }
@@ -1407,6 +2535,62 @@
             "Skull Relic"
           ],
           "size": 32
+        },
+        {
+          "x": 201,
+          "y": 437,
+          "locations": [
+            "Catacombs Checkpoint (19,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 375,
+          "y": 149,
+          "locations": [
+            "Catacombs Checkpoint (20,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 408,
+          "y": 379,
+          "locations": [
+            "Catacombs Checkpoint (20,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 622,
+          "y": 130,
+          "locations": [
+            "Catacombs Checkpoint (21,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 802,
+          "y": 352,
+          "locations": [
+            "Catacombs Checkpoint (22,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1000,
+          "y": 496,
+          "locations": [
+            "Catacombs Checkpoint (23,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 890,
+          "y": 293,
+          "locations": [
+            "Catacombs Checkpoint (23,9)"
+          ],
+          "size": 32
         }
       ]
     },
@@ -1416,18 +2600,42 @@
       "location_size": 32,
       "markers": [
         {
-          "x": 196,
-          "y": 129,
+          "x": 95,
+          "y": 332,
           "locations": [
-            "Cavern Green Orb (25,12)"
+            "Caverns Checkpoint (25,10)"
           ],
           "size": 32
         },
         {
-          "x": 659,
-          "y": 165,
+          "x": 378,
+          "y": 255,
           "locations": [
-            "Cavern Green Orb (28,12)"
+            "Caverns Checkpoint (26,11)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 501,
+          "y": 73,
+          "locations": [
+            "Caverns Checkpoint (27,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 188,
+          "y": 121,
+          "locations": [
+            "Caverns Green Orb (25,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 647,
+          "y": 160,
+          "locations": [
+            "Caverns Green Orb (28,12)"
           ],
           "size": 32
         }
@@ -1463,8 +2671,8 @@
           "size": 32
         },
         {
-          "x": 674,
-          "y": 709,
+          "x": 673,
+          "y": 707,
           "locations": [
             "City Red Orb (24,6)"
           ],
@@ -1495,26 +2703,138 @@
           "size": 32
         },
         {
-          "x": 1385,
-          "y": 120,
-          "locations": [
-            "Cavern Green Orb (28,12)"
-          ],
-          "size": 32
-        },
-        {
-          "x": 1298,
-          "y": 242,
-          "locations": [
-            "Rabbit Telescope"
-          ],
-          "size": 32
-        },
-        {
           "x": 94,
           "y": 1274,
           "locations": [
             "Conch"
+          ],
+          "size": 32
+        },
+        {
+          "x": 309,
+          "y": 1189,
+          "locations": [
+            "City Checkpoint (22,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 363,
+          "y": 986,
+          "locations": [
+            "City Checkpoint (22,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 549,
+          "y": 1062,
+          "locations": [
+            "City Checkpoint (23,3)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 413,
+          "y": 737,
+          "locations": [
+            "City Checkpoint (23,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 817,
+          "y": 851,
+          "locations": [
+            "City Checkpoint (25,5)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1031,
+          "y": 1179,
+          "locations": [
+            "City Checkpoint (26,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 998,
+          "y": 977,
+          "locations": [
+            "City Checkpoint (26,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1126,
+          "y": 668,
+          "locations": [
+            "City Checkpoint (26,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1032,
+          "y": 437,
+          "locations": [
+            "City Checkpoint (26,9)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1229,
+          "y": 764,
+          "locations": [
+            "City Checkpoint (27,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1452,
+          "y": 1306,
+          "locations": [
+            "City Checkpoint (28,1)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1404,
+          "y": 563,
+          "locations": [
+            "City Checkpoint (28,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1295,
+          "y": 244,
+          "locations": [
+            "City Telescope"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1376,
+          "y": 109,
+          "locations": [
+            "Caverns Green Orb (28,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1706,
+          "y": 117,
+          "locations": [
+            "City Dragon Egg Statue (29,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1681,
+          "y": 266,
+          "locations": [
+            "Engineer Tower Checkpoint"
           ],
           "size": 32
         }
@@ -1550,10 +2870,82 @@
           "size": 32
         },
         {
-          "x": 539,
-          "y": 431,
+          "x": 69,
+          "y": 539,
           "locations": [
-            "Wolf Telescope"
+            "Cliffs Checkpoint (1,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 90,
+          "y": 220,
+          "locations": [
+            "Cliffs Checkpoint (1,18)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 444,
+          "y": 297,
+          "locations": [
+            "Cliffs Checkpoint (3,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 743,
+          "y": 519,
+          "locations": [
+            "Cliffs Checkpoint (4,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1145,
+          "y": 530,
+          "locations": [
+            "Cliffs Checkpoint (6,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1087,
+          "y": 326,
+          "locations": [
+            "Cliffs Checkpoint (6,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1322,
+          "y": 432,
+          "locations": [
+            "Cliffs Checkpoint (7,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1428,
+          "y": 510,
+          "locations": [
+            "Cliffs Checkpoint (8,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1436,
+          "y": 259,
+          "locations": [
+            "Cliffs Checkpoint (8,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 534,
+          "y": 432,
+          "locations": [
+            "Cliffs Telescope"
           ],
           "size": 32
         }
@@ -1597,14 +2989,6 @@
           "size": 32
         },
         {
-          "x": 785,
-          "y": 278,
-          "locations": [
-            "Fish Telescope"
-          ],
-          "size": 32
-        },
-        {
           "x": 55,
           "y": 563,
           "locations": [
@@ -1619,6 +3003,62 @@
             "Sea Dragon"
           ],
           "size": 32
+        },
+        {
+          "x": 211,
+          "y": 699,
+          "locations": [
+            "Coast Dragon Egg Statue (0,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 423,
+          "y": 387,
+          "locations": [
+            "Coast Checkpoint (1,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 580,
+          "y": 184,
+          "locations": [
+            "Coast Checkpoint (2,9)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 767,
+          "y": 493,
+          "locations": [
+            "Coast Checkpoint (3,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1121,
+          "y": 705,
+          "locations": [
+            "Coast Checkpoint (5,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1721,
+          "y": 696,
+          "locations": [
+            "Coast Checkpoint (8,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 785,
+          "y": 282,
+          "locations": [
+            "Coast Telescope"
+          ],
+          "size": 32
         }
       ]
     },
@@ -1627,14 +3067,6 @@
       "image": "images/8.png",
       "location_size": 32,
       "markers": [
-        {
-          "x": 833,
-          "y": 281,
-          "locations": [
-            "Bamboo Forest Quill (11,1)"
-          ],
-          "size": 32
-        },
         {
           "x": 1332,
           "y": 154,
@@ -1648,6 +3080,46 @@
           "y": 27,
           "locations": [
             "Sea Cave Red Orb (7,3)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 687,
+          "y": 176,
+          "locations": [
+            "Sea Cave Checkpoint (10,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 156,
+          "y": 166,
+          "locations": [
+            "Sea Cave Checkpoint (7,2)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 432,
+          "y": 21,
+          "locations": [
+            "Sea Cave Checkpoint (9,3)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 628,
+          "y": 263,
+          "locations": [
+            "Bamboo Grove Checkpoint (10,1)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 829,
+          "y": 283,
+          "locations": [
+            "Bamboo Grove Quill (11,1)"
           ],
           "size": 32
         }
@@ -1705,6 +3177,46 @@
             "Den Yellow Orb (21,13)"
           ],
           "size": 32
+        },
+        {
+          "x": 438,
+          "y": 265,
+          "locations": [
+            "Den Checkpoint (21,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 506,
+          "y": 149,
+          "locations": [
+            "Den Checkpoint (21,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 752,
+          "y": 138,
+          "locations": [
+            "Den Checkpoint (22,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 834,
+          "y": 332,
+          "locations": [
+            "Den Checkpoint (23,11)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 910,
+          "y": 255,
+          "locations": [
+            "Den Checkpoint (23,12)"
+          ],
+          "size": 32
         }
       ]
     },
@@ -1738,26 +3250,106 @@
           "size": 32
         },
         {
-          "x": 326,
-          "y": 528,
-          "locations": [
-            "Owl Telescope"
-          ],
-          "size": 32
-        },
-        {
-          "x": 427,
-          "y": 199,
-          "locations": [
-            "Cabin Library Quill"
-          ],
-          "size": 32
-        },
-        {
           "x": 620,
           "y": 337,
           "locations": [
             "Earth Dragon"
+          ],
+          "size": 32
+        },
+        {
+          "x": 328,
+          "y": 530,
+          "locations": [
+            "Forest Telescope"
+          ],
+          "size": 32
+        },
+        {
+          "x": 421,
+          "y": 204,
+          "locations": [
+            "Forest Library Quill"
+          ],
+          "size": 32
+        },
+        {
+          "x": 264,
+          "y": 541,
+          "locations": [
+            "Forest Checkpoint (22,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 229,
+          "y": 329,
+          "locations": [
+            "Forest Checkpoint (22,18)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 736,
+          "y": 531,
+          "locations": [
+            "Forest Checkpoint (24,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 607,
+          "y": 386,
+          "locations": [
+            "Forest Checkpoint (24,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 795,
+          "y": 743,
+          "locations": [
+            "Forest Checkpoint (25,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 984,
+          "y": 416,
+          "locations": [
+            "Forest Checkpoint (26,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1177,
+          "y": 734,
+          "locations": [
+            "Forest Checkpoint (27,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1326,
+          "y": 492,
+          "locations": [
+            "Forest Checkpoint (27,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1372,
+          "y": 609,
+          "locations": [
+            "Forest Checkpoint (28,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 237,
+          "y": 754,
+          "locations": [
+            "Glade Checkpoint (22,14)"
           ],
           "size": 32
         }
@@ -1873,14 +3465,6 @@
           "size": 32
         },
         {
-          "x": 2704,
-          "y": 185,
-          "locations": [
-            "Crown Relic"
-          ],
-          "size": 32
-        },
-        {
           "x": 923,
           "y": 203,
           "locations": [
@@ -1919,6 +3503,110 @@
             "Fruit Relic"
           ],
           "size": 32
+        },
+        {
+          "x": 959,
+          "y": 628,
+          "locations": [
+            "Glade Checkpoint (10,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 947,
+          "y": 300,
+          "locations": [
+            "Glade Checkpoint (10,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1207,
+          "y": 715,
+          "locations": [
+            "Glade Checkpoint (11,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1369,
+          "y": 502,
+          "locations": [
+            "Glade Checkpoint (12,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1304,
+          "y": 204,
+          "locations": [
+            "Glade Checkpoint (12,17)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1597,
+          "y": 319,
+          "locations": [
+            "Glade Checkpoint (13,16)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 2334,
+          "y": 369,
+          "locations": [
+            "Glade Checkpoint (17,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 2680,
+          "y": 494,
+          "locations": [
+            "Glade Checkpoint (19,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 3230,
+          "y": 523,
+          "locations": [
+            "Glade Checkpoint (22,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1769,
+          "y": 560,
+          "locations": [
+            "Glade Checkpoint (8,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 503,
+          "y": 532,
+          "locations": [
+            "Glade Checkpoint (8,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 779,
+          "y": 417,
+          "locations": [
+            "Glade Checkpoint (9,15)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 2703,
+          "y": 184,
+          "locations": [
+            "Complete Crown Constellation"
+          ],
+          "size": 32
         }
       ]
     },
@@ -1940,6 +3628,14 @@
           "y": 396,
           "locations": [
             "Castle Quill West"
+          ],
+          "size": 32
+        },
+        {
+          "x": 385,
+          "y": 382,
+          "locations": [
+            "Castle Interior Checkpoint"
           ],
           "size": 32
         }
@@ -1973,6 +3669,46 @@
             "Map Markers"
           ],
           "size": 32
+        },
+        {
+          "x": 279,
+          "y": 225,
+          "locations": [
+            "Workshop Checkpoint (15,11)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 574,
+          "y": 110,
+          "locations": [
+            "Workshop Checkpoint (16,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 498,
+          "y": 428,
+          "locations": [
+            "Workshop Checkpoint (16,9)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 744,
+          "y": 320,
+          "locations": [
+            "Workshop Checkpoint (17,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1101,
+          "y": 98,
+          "locations": [
+            "Workshop Checkpoint (19,12)"
+          ],
+          "size": 32
         }
       ]
     },
@@ -1986,6 +3722,126 @@
           "y": 532,
           "locations": [
             "Wand Relic"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1142,
+          "y": 478,
+          "locations": [
+            "Deep Catacombs Checkpoint (19,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1372,
+          "y": 274,
+          "locations": [
+            "Deep Catacombs Checkpoint (20,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 255,
+          "y": 323,
+          "locations": [
+            "City Checkpoint (14,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 897,
+          "y": 428,
+          "locations": [
+            "City Checkpoint (18,5)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 334,
+          "y": 110,
+          "locations": [
+            "Swamp Checkpoint (15,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 762,
+          "y": 181,
+          "locations": [
+            "Wand Trial Puzzle 1"
+          ],
+          "size": 32
+        },
+        {
+          "x": 547,
+          "y": 180,
+          "locations": [
+            "Wand Trial Puzzle 2"
+          ],
+          "size": 32
+        },
+        {
+          "x": 365,
+          "y": 181,
+          "locations": [
+            "Wand Trial Puzzle 3"
+          ],
+          "size": 32
+        },
+        {
+          "x": 379,
+          "y": 285,
+          "locations": [
+            "Wand Trial Puzzle 4"
+          ],
+          "size": 32
+        },
+        {
+          "x": 571,
+          "y": 286,
+          "locations": [
+            "Wand Trial Puzzle 5"
+          ],
+          "size": 32
+        },
+        {
+          "x": 730,
+          "y": 287,
+          "locations": [
+            "Wand Trial Puzzle 6"
+          ],
+          "size": 32
+        },
+        {
+          "x": 762,
+          "y": 392,
+          "locations": [
+            "Wand Trial Puzzle 7"
+          ],
+          "size": 32
+        },
+        {
+          "x": 574,
+          "y": 388,
+          "locations": [
+            "Wand Trial Puzzle 8"
+          ],
+          "size": 32
+        },
+        {
+          "x": 391,
+          "y": 386,
+          "locations": [
+            "Wand Trial Puzzle 9"
+          ],
+          "size": 32
+        },
+        {
+          "x": 766,
+          "y": 526,
+          "locations": [
+            "Activate Braziers"
           ],
           "size": 32
         }
@@ -2043,6 +3899,102 @@
             "Swamp Red Orb (8,7)"
           ],
           "size": 32
+        },
+        {
+          "x": 1911,
+          "y": 788,
+          "locations": [
+            "Swamp Checkpoint (10,4)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 2236,
+          "y": 373,
+          "locations": [
+            "Swamp Checkpoint (12,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 2465,
+          "y": 634,
+          "locations": [
+            "Swamp Checkpoint (13,5)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 774,
+          "y": 161,
+          "locations": [
+            "Swamp Checkpoint (4,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 785,
+          "y": 469,
+          "locations": [
+            "Swamp Checkpoint (4,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 944,
+          "y": 595,
+          "locations": [
+            "Swamp Checkpoint (5,6)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 961,
+          "y": 364,
+          "locations": [
+            "Swamp Checkpoint (5,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1078,
+          "y": 267,
+          "locations": [
+            "Swamp Checkpoint (6,9)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1332,
+          "y": 161,
+          "locations": [
+            "Swamp Checkpoint (7,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1241,
+          "y": 692,
+          "locations": [
+            "Swamp Checkpoint (7,5)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1243,
+          "y": 479,
+          "locations": [
+            "Swamp Checkpoint (7,7)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1677,
+          "y": 567,
+          "locations": [
+            "Swamp Checkpoint (9,6)"
+          ],
+          "size": 32
         }
       ]
     },
@@ -2082,6 +4034,46 @@
             "Swamp Blue Orb (4,11)"
           ],
           "size": 32
+        },
+        {
+          "x": 105,
+          "y": 396,
+          "locations": [
+            "Tundra Checkpoint (1,11)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 272,
+          "y": 156,
+          "locations": [
+            "Tundra Checkpoint (2,13)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 739,
+          "y": 281,
+          "locations": [
+            "Tundra Checkpoint (4,12)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 695,
+          "y": 88,
+          "locations": [
+            "Tundra Checkpoint (4,14)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 1227,
+          "y": 242,
+          "locations": [
+            "Tundra Checkpoint (7,12)"
+          ],
+          "size": 32
         }
       ]
     },
@@ -2119,6 +4111,38 @@
           "y": 124,
           "locations": [
             "Waterworks Quill (9,10)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 351,
+          "y": 377,
+          "locations": [
+            "Waterworks Checkpoint (10,8)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 825,
+          "y": 48,
+          "locations": [
+            "Waterworks Checkpoint (12,11)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 757,
+          "y": 270,
+          "locations": [
+            "Waterworks Checkpoint (12,9)"
+          ],
+          "size": 32
+        },
+        {
+          "x": 223,
+          "y": 57,
+          "locations": [
+            "Waterworks Checkpoint (9,11)"
           ],
           "size": 32
         }
