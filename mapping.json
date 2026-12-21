@@ -3295,6 +3295,22 @@
                 "Castle Interior Checkpoint"
               ],
               "size": 32
+            },
+            {
+              "x": 408,
+              "y": 906,
+              "locations": [
+                "Coast Telescope"
+              ],
+              "size": 32
+            },
+            {
+              "x": 3842,
+              "y": 687,
+              "locations": [
+                "City Telescope"
+              ],
+              "size": 32
             }
           ]
         }
