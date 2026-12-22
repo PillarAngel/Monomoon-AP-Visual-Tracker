@@ -5,6 +5,8 @@ Room map by Loeris Otter
 
 In game map by DragonSlayr15001
 
+In game grid map by Zygan
+
 
 # SETUP
 
