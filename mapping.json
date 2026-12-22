@@ -2176,15 +2176,15 @@
                 },
                 {
                   "x": 3067,
-                  "y": 1076,
+                  "y": 1072,
                   "locations": [
                     "Scales Relic"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3262,
-                  "y": 838,
+                  "x": 3254,
+                  "y": 833,
                   "locations": [
                     "Skull Relic"
                   ],
@@ -2200,7 +2200,7 @@
                 },
                 {
                   "x": 3362,
-                  "y": 135,
+                  "y": 133,
                   "locations": [
                     "Earth Dragon"
                   ],
@@ -2271,7 +2271,7 @@
                   "size": 32
                 },
                 {
-                  "x": 3130,
+                  "x": 3129,
                   "y": 280,
                   "locations": [
                     "Forest Telescope"
@@ -2327,8 +2327,8 @@
                   "size": 32
                 },
                 {
-                  "x": 3260,
-                  "y": 377,
+                  "x": 3261,
+                  "y": 373,
                   "locations": [
                     "Forest Library Quill"
                   ],
@@ -2336,7 +2336,7 @@
                 },
                 {
                   "x": 2399,
-                  "y": 986,
+                  "y": 982,
                   "locations": [
                     "Wand Trial Puzzle 1"
                   ],
@@ -2344,63 +2344,63 @@
                 },
                 {
                   "x": 2258,
-                  "y": 986,
+                  "y": 982,
                   "locations": [
                     "Wand Trial Puzzle 2"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2115,
-                  "y": 986,
+                  "x": 2117,
+                  "y": 982,
                   "locations": [
                     "Wand Trial Puzzle 3"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2115,
-                  "y": 1064,
+                  "x": 2116,
+                  "y": 1059,
                   "locations": [
                     "Wand Trial Puzzle 4"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2257,
-                  "y": 1064,
+                  "x": 2258,
+                  "y": 1059,
                   "locations": [
                     "Wand Trial Puzzle 5"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2399,
-                  "y": 1064,
+                  "x": 2398,
+                  "y": 1060,
                   "locations": [
                     "Wand Trial Puzzle 6"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2398,
-                  "y": 1142,
+                  "x": 2400,
+                  "y": 1137,
                   "locations": [
                     "Wand Trial Puzzle 7"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2257,
-                  "y": 1141,
+                  "x": 2258,
+                  "y": 1138,
                   "locations": [
                     "Wand Trial Puzzle 8"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2115,
-                  "y": 1141,
+                  "x": 2117,
+                  "y": 1138,
                   "locations": [
                     "Wand Trial Puzzle 9"
                   ],
@@ -2423,64 +2423,64 @@
                   "size": 32
                 },
                 {
-                  "x": 1704,
-                  "y": 1279,
+                  "x": 1706,
+                  "y": 1274,
                   "locations": [
                     "Abyss Checkpoint (12,3)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2123,
-                  "y": 1290,
+                  "x": 2124,
+                  "y": 1285,
                   "locations": [
                     "Abyss Checkpoint (15,3)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2399,
-                  "y": 1340,
+                  "x": 2401,
+                  "y": 1337,
                   "locations": [
                     "Abyss Checkpoint (17,2)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2547,
-                  "y": 1383,
+                  "x": 2548,
+                  "y": 1380,
                   "locations": [
                     "Abyss Checkpoint (18,2)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2658,
-                  "y": 1446,
+                  "x": 2659,
+                  "y": 1442,
                   "locations": [
                     "Abyss Checkpoint (19,1)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2788,
-                  "y": 1305,
+                  "x": 2789,
+                  "y": 1301,
                   "locations": [
                     "Abyss Checkpoint (20,3)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1368,
-                  "y": 1438,
+                  "x": 1369,
+                  "y": 1436,
                   "locations": [
                     "Bamboo Grove Checkpoint (10,1)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1776,
-                  "y": 135,
+                  "x": 1778,
+                  "y": 130,
                   "locations": [
                     "Castle Checkpoint (13,18)"
                   ],
@@ -2488,15 +2488,15 @@
                 },
                 {
                   "x": 1939,
-                  "y": 207,
+                  "y": 204,
                   "locations": [
                     "Castle Checkpoint (14,17)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2102,
-                  "y": 328,
+                  "x": 2103,
+                  "y": 325,
                   "locations": [
                     "Castle Checkpoint (15,15)"
                   ],
@@ -2504,15 +2504,15 @@
                 },
                 {
                   "x": 2089,
-                  "y": 135,
+                  "y": 133,
                   "locations": [
                     "Castle Checkpoint (15,18)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2413,
-                  "y": 327,
+                  "x": 2414,
+                  "y": 324,
                   "locations": [
                     "Castle Checkpoint (17,15)"
                   ],
@@ -2520,23 +2520,23 @@
                 },
                 {
                   "x": 2703,
-                  "y": 944,
+                  "y": 940,
                   "locations": [
                     "Catacombs Checkpoint (19,7)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2831,
-                  "y": 732,
+                  "x": 2832,
+                  "y": 728,
                   "locations": [
                     "Catacombs Checkpoint (20,10)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2856,
-                  "y": 901,
+                  "x": 2857,
+                  "y": 897,
                   "locations": [
                     "Catacombs Checkpoint (20,8)"
                   ],
@@ -2544,15 +2544,15 @@
                 },
                 {
                   "x": 3015,
-                  "y": 718,
+                  "y": 714,
                   "locations": [
                     "Catacombs Checkpoint (21,10)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3146,
-                  "y": 883,
+                  "x": 3148,
+                  "y": 875,
                   "locations": [
                     "Catacombs Checkpoint (22,8)"
                   ],
@@ -2567,40 +2567,40 @@
                   "size": 32
                 },
                 {
-                  "x": 3214,
-                  "y": 837,
+                  "x": 3213,
+                  "y": 833,
                   "locations": [
                     "Catacombs Checkpoint (23,9)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3500,
-                  "y": 711,
+                  "x": 3501,
+                  "y": 707,
                   "locations": [
                     "Caverns Checkpoint (25,10)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3691,
-                  "y": 654,
+                  "x": 3690,
+                  "y": 651,
                   "locations": [
                     "Caverns Checkpoint (26,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3798,
-                  "y": 517,
+                  "x": 3797,
+                  "y": 515,
                   "locations": [
                     "Caverns Checkpoint (27,13)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2933,
-                  "y": 590,
+                  "x": 2930,
+                  "y": 588,
                   "locations": [
                     "Den Checkpoint (21,12)"
                   ],
@@ -2615,24 +2615,24 @@
                   "size": 32
                 },
                 {
-                  "x": 3160,
-                  "y": 498,
+                  "x": 3161,
+                  "y": 495,
                   "locations": [
                     "Den Checkpoint (22,13)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3220,
-                  "y": 640,
+                  "x": 3221,
+                  "y": 637,
                   "locations": [
                     "Den Checkpoint (23,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3277,
-                  "y": 582,
+                  "x": 3276,
+                  "y": 579,
                   "locations": [
                     "Den Checkpoint (23,12)"
                   ],
@@ -2647,16 +2647,16 @@
                   "size": 32
                 },
                 {
-                  "x": 2494,
-                  "y": 1149,
+                  "x": 2496,
+                  "y": 1145,
                   "locations": [
                     "City Checkpoint (18,5)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3124,
-                  "y": 1376,
+                  "x": 3125,
+                  "y": 1370,
                   "locations": [
                     "City Checkpoint (22,2)"
                   ],
@@ -2679,8 +2679,8 @@
                   "size": 32
                 },
                 {
-                  "x": 3199,
-                  "y": 1043,
+                  "x": 3200,
+                  "y": 1039,
                   "locations": [
                     "City Checkpoint (23,6)"
                   ],
@@ -2688,7 +2688,7 @@
                 },
                 {
                   "x": 3496,
-                  "y": 1128,
+                  "y": 1125,
                   "locations": [
                     "City Checkpoint (25,5)"
                   ],
@@ -2696,15 +2696,15 @@
                 },
                 {
                   "x": 3652,
-                  "y": 1368,
+                  "y": 1365,
                   "locations": [
                     "City Checkpoint (26,2)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3632,
-                  "y": 1220,
+                  "x": 3631,
+                  "y": 1217,
                   "locations": [
                     "City Checkpoint (26,4)"
                   ],
@@ -2712,7 +2712,7 @@
                 },
                 {
                   "x": 3723,
-                  "y": 993,
+                  "y": 989,
                   "locations": [
                     "City Checkpoint (26,7)"
                   ],
@@ -2720,7 +2720,7 @@
                 },
                 {
                   "x": 3655,
-                  "y": 822,
+                  "y": 818,
                   "locations": [
                     "City Checkpoint (26,9)"
                   ],
@@ -2728,15 +2728,15 @@
                 },
                 {
                   "x": 3801,
-                  "y": 1064,
+                  "y": 1061,
                   "locations": [
                     "City Checkpoint (27,6)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3960,
-                  "y": 1460,
+                  "x": 3959,
+                  "y": 1457,
                   "locations": [
                     "City Checkpoint (28,1)"
                   ],
@@ -2752,15 +2752,15 @@
                 },
                 {
                   "x": 2675,
-                  "y": 1184,
+                  "y": 1180,
                   "locations": [
                     "Deep Catacombs Checkpoint (19,4)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2845,
-                  "y": 1036,
+                  "x": 2846,
+                  "y": 1031,
                   "locations": [
                     "Deep Catacombs Checkpoint (20,6)"
                   ],
@@ -2768,23 +2768,23 @@
                 },
                 {
                   "x": 3960,
-                  "y": 611,
+                  "y": 607,
                   "locations": [
                     "Engineer Tower Checkpoint"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3089,
-                  "y": 284,
+                  "x": 3088,
+                  "y": 281,
                   "locations": [
                     "Forest Checkpoint (22,16)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3061,
-                  "y": 129,
+                  "x": 3062,
+                  "y": 126,
                   "locations": [
                     "Forest Checkpoint (22,18)"
                   ],
@@ -2792,15 +2792,15 @@
                 },
                 {
                   "x": 3433,
-                  "y": 277,
+                  "y": 274,
                   "locations": [
                     "Forest Checkpoint (24,16)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3340,
-                  "y": 171,
+                  "x": 3341,
+                  "y": 169,
                   "locations": [
                     "Forest Checkpoint (24,17)"
                   ],
@@ -2808,7 +2808,7 @@
                 },
                 {
                   "x": 3478,
-                  "y": 434,
+                  "y": 431,
                   "locations": [
                     "Forest Checkpoint (25,14)"
                   ],
@@ -2816,7 +2816,7 @@
                 },
                 {
                   "x": 3617,
-                  "y": 193,
+                  "y": 191,
                   "locations": [
                     "Forest Checkpoint (26,17)"
                   ],
@@ -2840,7 +2840,7 @@
                 },
                 {
                   "x": 3904,
-                  "y": 335,
+                  "y": 332,
                   "locations": [
                     "Forest Checkpoint (28,15)"
                   ],
@@ -2855,16 +2855,16 @@
                   "size": 32
                 },
                 {
-                  "x": 2093,
-                  "y": 681,
+                  "x": 2094,
+                  "y": 679,
                   "locations": [
                     "Workshop Checkpoint (15,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2313,
-                  "y": 597,
+                  "x": 2314,
+                  "y": 593,
                   "locations": [
                     "Workshop Checkpoint (16,12)"
                   ],
@@ -2895,24 +2895,24 @@
                   "size": 32
                 },
                 {
-                  "x": 1400,
-                  "y": 519,
+                  "x": 1402,
+                  "y": 516,
                   "locations": [
                     "Glade Checkpoint (10,13)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1393,
-                  "y": 277,
+                  "x": 1395,
+                  "y": 275,
                   "locations": [
                     "Glade Checkpoint (10,16)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1584,
-                  "y": 583,
+                  "x": 1586,
+                  "y": 580,
                   "locations": [
                     "Glade Checkpoint (11,12)"
                   ],
@@ -2927,32 +2927,32 @@
                   "size": 32
                 },
                 {
-                  "x": 1655,
-                  "y": 207,
+                  "x": 1658,
+                  "y": 203,
                   "locations": [
                     "Glade Checkpoint (12,17)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1872,
-                  "y": 292,
+                  "x": 1873,
+                  "y": 289,
                   "locations": [
                     "Glade Checkpoint (13,16)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2441,
-                  "y": 505,
+                  "x": 2442,
+                  "y": 501,
                   "locations": [
                     "Glade Checkpoint (17,13)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2665,
-                  "y": 420,
+                  "x": 2666,
+                  "y": 416,
                   "locations": [
                     "Glade Checkpoint (19,14)"
                   ],
@@ -2967,64 +2967,64 @@
                   "size": 32
                 },
                 {
-                  "x": 1117,
-                  "y": 597,
+                  "x": 1120,
+                  "y": 594,
                   "locations": [
                     "Glade Checkpoint (8,12)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1068,
-                  "y": 449,
+                  "x": 1071,
+                  "y": 444,
                   "locations": [
                     "Glade Checkpoint (8,14)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1269,
-                  "y": 363,
+                  "x": 1272,
+                  "y": 359,
                   "locations": [
                     "Glade Checkpoint (9,15)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1372,
-                  "y": 895,
+                  "x": 1374,
+                  "y": 891,
                   "locations": [
                     "Waterworks Checkpoint (10,8)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1719,
-                  "y": 654,
+                  "x": 1721,
+                  "y": 651,
                   "locations": [
                     "Waterworks Checkpoint (12,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1668,
-                  "y": 817,
+                  "x": 1669,
+                  "y": 815,
                   "locations": [
                     "Waterworks Checkpoint (12,9)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1280,
-                  "y": 661,
+                  "x": 1281,
+                  "y": 657,
                   "locations": [
                     "Waterworks Checkpoint (9,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1417,
-                  "y": 1220,
+                  "x": 1421,
+                  "y": 1217,
                   "locations": [
                     "Swamp Checkpoint (10,4)"
                   ],
@@ -3032,7 +3032,7 @@
                 },
                 {
                   "x": 1663,
-                  "y": 908,
+                  "y": 905,
                   "locations": [
                     "Swamp Checkpoint (12,8)"
                   ],
@@ -3071,32 +3071,32 @@
                   "size": 32
                 },
                 {
-                  "x": 713,
-                  "y": 1072,
+                  "x": 716,
+                  "y": 1069,
                   "locations": [
                     "Swamp Checkpoint (5,6)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 727,
-                  "y": 902,
+                  "x": 728,
+                  "y": 900,
                   "locations": [
                     "Swamp Checkpoint (5,8)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 812,
-                  "y": 830,
+                  "x": 816,
+                  "y": 825,
                   "locations": [
                     "Swamp Checkpoint (6,9)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1000,
-                  "y": 753,
+                  "x": 1002,
+                  "y": 750,
                   "locations": [
                     "Swamp Checkpoint (7,10)"
                   ],
@@ -3111,16 +3111,16 @@
                   "size": 32
                 },
                 {
-                  "x": 933,
-                  "y": 987,
+                  "x": 935,
+                  "y": 983,
                   "locations": [
                     "Swamp Checkpoint (7,7)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1252,
-                  "y": 1048,
+                  "x": 1253,
+                  "y": 1047,
                   "locations": [
                     "Swamp Checkpoint (9,6)"
                   ],
@@ -3135,32 +3135,32 @@
                   "size": 32
                 },
                 {
-                  "x": 1022,
-                  "y": 1368,
+                  "x": 1024,
+                  "y": 1365,
                   "locations": [
                     "Sea Cave Checkpoint (7,2)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1227,
-                  "y": 1264,
+                  "x": 1230,
+                  "y": 1259,
                   "locations": [
                     "Sea Cave Checkpoint (9,3)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 137,
-                  "y": 979,
+                  "x": 139,
+                  "y": 976,
                   "locations": [
                     "Coast Checkpoint (1,7)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 253,
-                  "y": 831,
+                  "x": 256,
+                  "y": 828,
                   "locations": [
                     "Coast Checkpoint (2,9)"
                   ],
@@ -3175,152 +3175,152 @@
                   "size": 32
                 },
                 {
-                  "x": 649,
-                  "y": 1212,
+                  "x": 652,
+                  "y": 1209,
                   "locations": [
                     "Coast Checkpoint (5,4)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1086,
-                  "y": 1207,
+                  "x": 1087,
+                  "y": 1204,
                   "locations": [
                     "Coast Checkpoint (8,4)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 126,
-                  "y": 676,
+                  "x": 128,
+                  "y": 671,
                   "locations": [
                     "Tundra Checkpoint (1,11)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 250,
-                  "y": 498,
+                  "x": 252,
+                  "y": 495,
                   "locations": [
                     "Tundra Checkpoint (2,13)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 590,
-                  "y": 588,
+                  "x": 592,
+                  "y": 585,
                   "locations": [
                     "Tundra Checkpoint (4,12)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 564,
-                  "y": 448,
+                  "x": 567,
+                  "y": 444,
                   "locations": [
                     "Tundra Checkpoint (4,14)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 951,
-                  "y": 560,
+                  "x": 954,
+                  "y": 557,
                   "locations": [
                     "Tundra Checkpoint (7,12)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 88,
-                  "y": 371,
+                  "x": 92,
+                  "y": 367,
                   "locations": [
                     "Cliffs Checkpoint (1,15)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 108,
-                  "y": 136,
+                  "x": 111,
+                  "y": 133,
                   "locations": [
                     "Cliffs Checkpoint (1,18)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 367,
-                  "y": 193,
+                  "x": 370,
+                  "y": 190,
                   "locations": [
                     "Cliffs Checkpoint (3,17)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 586,
-                  "y": 357,
+                  "x": 590,
+                  "y": 354,
                   "locations": [
                     "Cliffs Checkpoint (4,15)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 884,
-                  "y": 361,
+                  "x": 885,
+                  "y": 359,
                   "locations": [
                     "Cliffs Checkpoint (6,15)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 837,
-                  "y": 213,
+                  "x": 838,
+                  "y": 211,
                   "locations": [
                     "Cliffs Checkpoint (6,17)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1011,
-                  "y": 291,
+                  "x": 1013,
+                  "y": 287,
                   "locations": [
                     "Cliffs Checkpoint (7,16)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1088,
-                  "y": 350,
+                  "x": 1091,
+                  "y": 346,
                   "locations": [
                     "Cliffs Checkpoint (8,15)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 1096,
-                  "y": 165,
+                  "x": 1099,
+                  "y": 162,
                   "locations": [
                     "Cliffs Checkpoint (8,17)"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 2190,
-                  "y": 511,
+                  "x": 2191,
+                  "y": 508,
                   "locations": [
                     "Castle Interior Checkpoint"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 408,
-                  "y": 906,
+                  "x": 410,
+                  "y": 904,
                   "locations": [
                     "Coast Telescope"
                   ],
                   "size": 32
                 },
                 {
-                  "x": 3842,
-                  "y": 687,
+                  "x": 3843,
+                  "y": 685,
                   "locations": [
                     "City Telescope"
                   ],
